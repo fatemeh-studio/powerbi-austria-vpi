@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "AustriaVPI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "49dd66ea-7291-4e87-a7c9-037b76db572d"
+  }
+}

@@ -1,0 +1,7 @@
+expression DataFolder = "C:\Users\Nutzer\pbi\powerbi-austria-vpi\data\raw\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: c552db84-bb6c-43f8-921e-7cee3e46c005
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
